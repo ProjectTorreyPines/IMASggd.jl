@@ -361,7 +361,7 @@ function interp(eqt::IMASdd.equilibrium__time_slice)
     p1 = eqt.profiles_1d
     p2 = eqt.profiles_2d[1]
     gq = eqt.global_quantities
-    psi_a = gq.psi_axis
+    psi_a = gq.psi_magnetic_axis
     psi_b = gq.psi_boundary
     rhon_eq = p1.rho_tor_norm
     psi_eq = p1.psi
